@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Producto destacado",
+    "categoria": "Destacados",
+    "descripcion": "Un producto especial de TRINI.",
+    "precio": 15990,
+    "imagen": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=700",
+    "destacado": true
+  },
+  {
+    "id": 2,
+    "nombre": "Colección esencial",
+    "categoria": "Colecciones",
+    "descripcion": "Una selección pensada para acompañarte.",
+    "precio": 19990,
+    "imagen": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700",
+    "destacado": true
+  },
+  {
+    "id": 3,
+    "nombre": "Edición especial",
+    "categoria": "Especiales",
+    "descripcion": "Un detalle único de nuestra colección.",
+    "precio": 12990,
+    "imagen": "https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=700",
+    "destacado": false
+  },
+  {
+    "id": 4,
+    "nombre": "Kit TRINI",
+    "categoria": "Kits",
+    "descripcion": "Una propuesta especial para regalar.",
+    "precio": 24990,
+    "imagen": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=700",
+    "destacado": true
+  }
+]
