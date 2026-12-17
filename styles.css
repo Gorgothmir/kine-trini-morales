@@ -1655,8 +1655,8 @@ p {
   margin: 0 auto 55px;
 
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 70px;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
 }
 
 .footer-trini__marca {
@@ -1692,6 +1692,7 @@ p {
 }
 
 .footer-trini__enlaces,
+.footer-trini__legal,
 .footer-trini__redes {
   display: flex;
   flex-direction: column;
@@ -1708,6 +1709,7 @@ p {
 }
 
 .footer-trini__enlaces a,
+.footer-trini__legal a,
 .footer-trini__redes a {
   color: rgba(241,250,248,.72);
   font-size: 13px;
@@ -1716,6 +1718,7 @@ p {
 }
 
 .footer-trini__enlaces a:hover,
+.footer-trini__legal a:hover,
 .footer-trini__redes a:hover {
   color: var(--color-turquesa);
   transform: translateX(4px);
@@ -1995,3 +1998,14 @@ nav a.nav-agenda{background:var(--color-green);color:var(--color-white)!importan
 #menu-toggle,.menu-toggle{min-height:44px;min-width:44px}
 footer a{display:inline-block;padding:11px 0}
 @media (max-width:600px){.agenda-reservo__pasos{gap:8px}.agenda-reservo__pasos li{padding:12px 6px;font-size:.82rem}.agenda-reservo{padding-bottom:96px}}
+
+
+/* FOCO VISIBLE PARA NAVEGACIÓN POR TECLADO */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-turquesa-deep);
+  outline-offset: 3px;
+}
+.footer-trini a:focus-visible {
+  outline-color: var(--color-turquesa);
+}

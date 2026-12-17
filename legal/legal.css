@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap');
+:root{--green:#145653;--turq:#35C8BF;--turq-deep:#17807A;--mint:#DDF3EF;--bg:#F1FAF8;--muted:#3F7471;--border:#D3EBE7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--green);font:17px/1.7 'DM Sans',Arial,sans-serif}
+a{color:var(--turq-deep)}
+a:focus-visible{outline:2px solid var(--turq-deep);outline-offset:3px}
+.top{background:var(--green);padding:18px 7%}
+.top a{color:var(--bg);text-decoration:none;font-weight:600}
+.wrap{max-width:780px;margin:0 auto;padding:36px 24px 70px}
+nav.docs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+nav.docs a{padding:8px 15px;border:1px solid var(--border);border-radius:999px;background:#fff;color:var(--green);text-decoration:none;font-size:15px}
+nav.docs a[aria-current="page"]{background:var(--green);color:var(--bg);border-color:var(--green)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin-bottom:8px}
+.upd{color:var(--muted);font-size:14px;margin-bottom:28px}
+h2{font-size:21px;margin:34px 0 8px}
+p,li{max-width:68ch}
+p{margin-bottom:12px}
+ul{margin:0 0 12px 22px}
+li{margin-bottom:6px}
+.foot{border-top:1px solid var(--border);padding:22px 7%;color:var(--muted);font-size:14px;text-align:center}
