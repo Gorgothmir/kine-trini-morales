@@ -54,13 +54,15 @@ La implementación utiliza las tecnologías presentes en el repositorio:
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/Gorgothmir/REPOSITORIO.git
+git clone https://github.com/Gorgothmir/kine-trini-morales
+.git
 ```
 
 Ingresar a la carpeta:
 
 ```bash
-cd REPOSITORIO
+cd kine-trini-morales
+
 ```
 
 Para ejecutar el proyecto localmente, utilizar un servidor estático o la extensión Live Server de Visual Studio Code.
