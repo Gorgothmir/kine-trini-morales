@@ -1,88 +1,92 @@
-# 🧠 Kine Trini Morales — Landing Page
+# TRINI — Kinesiología a domicilio
 
-Landing page profesional para servicios de kinesiología, enfocada en captación de pacientes, presentación clara de servicios y contacto rápido vía WhatsApp.
+Landing page institucional de Trinidad Morales, kinesióloga, orientada a presentar sus servicios profesionales, comunicar su modalidad de atención domiciliaria y facilitar el contacto directo mediante WhatsApp.
 
----
+## Objetivo
 
-## 🎯 Objetivo
+Desarrollar una presencia digital profesional, clara y accesible que permita a potenciales pacientes:
 
-Crear una página simple, rápida y efectiva que:
+- Conocer a Trinidad y su propuesta profesional.
+- Consultar los servicios de kinesiología disponibles.
+- Conocer las zonas de cobertura domiciliaria.
+- Resolver dudas sobre la atención.
+- Contactar directamente mediante WhatsApp.
 
-* Presente los servicios de kinesiología
-* Genere confianza en potenciales pacientes
-* Facilite el contacto inmediato
-* Sea adaptable a móvil (mobile-first)
+## Alcance de la versión 1.0
 
----
+TRINI Landing v1.0 es un sitio institucional informativo.
 
-## 🛠️ Tecnologías
+Incluye:
 
-* React
-* Vite
-* CSS / Tailwind (si aplica)
-* JavaScript (ES6+)
+- Presentación profesional.
+- Información sobre servicios y especialidades.
+- Modalidad de atención domiciliaria.
+- Zonas de cobertura.
+- Información de contacto.
+- Acceso directo a WhatsApp.
+- Diseño adaptable a dispositivos móviles.
 
----
+### Fuera del alcance actual
 
-## 📸 Secciones de la Landing
+Esta versión no incorpora:
 
-* Hero (presentación principal)
-* Sobre mí
-* Servicios
-* Beneficios
-* Testimonios *(opcional)*
-* Contacto (WhatsApp directo)
+- Agenda o reservas online.
+- Pagos electrónicos.
+- Carrito de compras.
+- Registro de pacientes.
+- Fichas clínicas digitales.
+- Panel administrativo.
+- Sistemas de seguimiento clínico.
 
----
+Las solicitudes de atención se coordinan directamente con Trinidad mediante WhatsApp.
 
-## ⚙️ Instalación y uso
+## Tecnologías
 
-```bash
-# Clonar repositorio
-git clone https://github.com/tu-usuario/tu-repo.git
+La implementación utiliza las tecnologías presentes en el repositorio:
 
-# Entrar al proyecto
-cd tu-repo
+- HTML5
+- CSS3
+- JavaScript
+- Recursos gráficos y tipográficos del proyecto.
 
-# Instalar dependencias
-npm install
+## Instalación y ejecución
 
-# Ejecutar en desarrollo
-npm run dev
-```
-
----
-
-## 📦 Build
+Clonar el repositorio:
 
 ```bash
-npm run build
+git clone https://github.com/Gorgothmir/REPOSITORIO.git
 ```
 
+Ingresar a la carpeta:
+
+```bash
+cd REPOSITORIO
+```
+
+Para ejecutar el proyecto localmente, utilizar un servidor estático o la extensión Live Server de Visual Studio Code.
+
+## Despliegue
+
+El proyecto está preparado para publicarse como sitio estático mediante GitHub Pages, sujeto a la configuración de rutas y recursos del repositorio.
+
+## Identidad visual
+
+La interfaz utiliza una identidad visual diseñada para comunicar profesionalismo, cercanía, confianza y bienestar.
+
+## Estado del proyecto
+
+**Versión:** 1.0  
+**Tipo:** Landing institucional  
+**Estado:** Revisión y validación de contenido.
+
+## Autoría y propiedad intelectual
+
+Diseño y desarrollo: Mr. Rups.
+
+Los derechos de uso, explotación y titularidad de los contenidos y componentes del proyecto se rigen por los acuerdos establecidos entre el desarrollador y la profesional responsable.
+
+No se autoriza la reutilización comercial del proyecto sin el permiso correspondiente.
+
 ---
 
-## 📱 Contacto
-
-Botón directo a WhatsApp integrado para conversión rápida.
-
----
-
-## 🧩 Mejoras futuras
-
-* Integración con agenda online
-* SEO optimizado
-* Animaciones suaves (UX)
-* Panel de administración básico
-* Google Analytics
-
----
-
-## 👨‍💻 Autor
-
-Desarrollado por [Tu Nombre]
-
----
-
-## 📄 Licencia
-
-Este proyecto es de uso privado / comercial según necesidad del cliente.
+TRINI — Kinesiología a domicilio.
